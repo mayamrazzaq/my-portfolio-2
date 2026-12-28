@@ -165,7 +165,7 @@
 
     <!-- Navigation -->
     <header>
-        <h2>MyPortfolio</h2>
+        <h2>My first web page</h2>
 
         <nav>
             <a href="#home">Home</a>
